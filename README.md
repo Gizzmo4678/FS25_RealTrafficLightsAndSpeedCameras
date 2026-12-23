@@ -202,6 +202,171 @@ Toutes les fonctions s'appliquent à l'ensemble des joueurs du serveur. La circu
 
 **Langues :** allemand, anglais et français.
 
-Un manuel détaillé expliquant toutes les fonctionnalités et tous les réglages est inclus directement dans le fichier ZIP.
+# Changelog – Version 1.1.0.0
 
-**Auteur :** Lars Maier
+## 🇩🇪 Deutsch
+
+### Neue Funktionen und Verbesserungen
+- Ampelschaltungen werden ausschließlich serverseitig verwaltet.
+- Neuer Schaltmodus „Jede Zufahrt einzeln“ (Standard).
+- Klassischer Schaltmodus (A/B + Linksabbieger) weiterhin verfügbar.
+- Verbesserte KI-Spurerkennung mit individueller Fahrzeugsperre je Ampel.
+- Neue weiße, geländeangepasste Haltelinien mit einstellbarer Höhe.
+- Neue Auslegerampel für Links-, Geradeaus- und Rechtsabbieger.
+- Verlängerter Ampelausleger auf 11,8 m.
+- Neues Admin-Menü mit Geräteverwaltung, Strafen, Punkten, Führerschein und Kreuzungsprüfung.
+- Strafen für Helfer, AutoDrive und Courseplay separat aktivierbar.
+
+### Ampelsystem
+- Zentrale Steuerung aller Ampeln einer Kreuzung im Umkreis von 400 m.
+- Individuelle Grünzeiten, Gelbphasen, Räumzeiten und Rot-Gelb-Phasen.
+- Optionale Nachtabschaltung mit gelbem Blinklicht.
+- Fußgängerampeln mit zusätzlicher Anforderungsphase.
+- KI-Verkehr hält bei Rot an der Haltelinie.
+- Optionale unsichtbare Fahrzeugsperre bei Rot.
+- Doppelampeln für Links- und Geradeaus- sowie Geradeaus- und Rechtsabbieger.
+- Automatische Signalgruppenzuweisung.
+- Kreuzungen werden auf der Karte gekennzeichnet.
+- Verbesserte Ausleger- und Pfeilampeln für mehrspurige Straßen.
+
+### Geschwindigkeitskontrollen
+- Einstellbares Tempolimit, Toleranz und Messrichtung.
+- Vier Strafstufen abhängig von der Geschwindigkeitsüberschreitung.
+- Blitzlicht und Benachrichtigung des betroffenen Hofes.
+- Mobiler Blitzer mit Versetzfunktion.
+
+### Punkte- und Führerscheinsystem
+- Ein Punkt pro Rotlicht- oder Geschwindigkeitsverstoß.
+- Warnungen ab 6 und 7 Punkten.
+- Führerscheinentzug beim 8. Punkt für 10 echte Minuten.
+- 15 Sekunden Countdown zum sicheren Anhalten.
+- Keine Punkte bei Verstößen durch Helfer, AutoDrive oder Courseplay.
+- Automatische Wiedererteilung des Führerscheins.
+
+### Multiplayer und Performance
+- Serverseitige Verwaltung von Ampelschaltungen und Messungen.
+- Einheitliche Signalzustände für alle Spieler.
+- Netzwerkübertragung nur bei Phasenwechseln.
+- Optimierte Verarbeitung in 0,1-Sekunden-Intervallen.
+- Nutzung auch auf nicht gekauftem Land möglich.
+
+### Bedienung
+- Einstellungen und Abreißen über Links-Alt + J.
+- Direkter Zugriff auf Geräteeinstellungen durch Anvisieren.
+- Nur Administratoren dürfen Ampeln und Blitzer kaufen und konfigurieren.
+
+---
+
+## 🇬🇧 English
+
+### New Features and Improvements
+- Traffic light switching is now managed exclusively by the server.
+- New "Each Approach Separately" mode (default).
+- Classic switching mode (A/B + left turns) remains available.
+- Improved AI lane detection with an individual vehicle blocker for each traffic light.
+- New white, terrain-adjusted stop lines with adjustable height.
+- New overhead traffic light for left, straight and right-turn signals.
+- Extended traffic light arm to 11.8 m.
+- New admin menu with device management, fines, points, driving licence and junction conflict checks.
+- Fines for helpers, AutoDrive and Courseplay can be enabled or disabled separately.
+
+### Traffic Light System
+- Central control of all traffic lights at a junction within a 400 m radius.
+- Individual green times, yellow phases, clearance times and red-yellow phases.
+- Optional night mode with flashing yellow lights.
+- Pedestrian lights with an additional request phase.
+- AI traffic stops at the stop line when the light is red.
+- Optional invisible vehicle blocker when the light is red.
+- Dual traffic lights for left/straight and straight/right lanes.
+- Automatic signal group assignment.
+- Junctions are marked on the map.
+- Improved overhead and arrow traffic lights for multi-lane roads.
+
+### Speed Enforcement
+- Adjustable speed limit, tolerance and detection direction.
+- Four fine levels depending on the amount of speeding.
+- Flash and notification to the affected farm.
+- Mobile speed camera with relocation function.
+
+### Points and Driving Licence System
+- One point for each red-light or speeding offence.
+- Warnings at 6 and 7 points.
+- Driving licence suspension at 8 points for 10 real-time minutes.
+- 15-second countdown to safely pull over.
+- No points for offences committed by helpers, AutoDrive or Courseplay.
+- Automatic reinstatement of the driving licence.
+
+### Multiplayer and Performance
+- Server-side management of traffic light switching and speed measurements.
+- Consistent signal states for all players.
+- Network updates only when signal phases change.
+- Optimised processing at 0.1-second intervals.
+- Can also be used on land that has not been purchased.
+
+### Controls
+- Configure and demolish devices using Left Alt + J.
+- Look at a device to open its settings directly.
+- Only administrators can purchase and configure traffic lights and speed cameras.
+
+---
+
+## 🇫🇷 Français
+
+### Nouvelles fonctionnalités et améliorations
+- La gestion des feux de circulation est désormais exclusivement assurée par le serveur.
+- Nouveau mode « Chaque accès séparément » (par défaut).
+- Le mode classique (A/B + tourne-à-gauche) reste disponible.
+- Amélioration de la détection des voies de l'IA avec une barrière individuelle pour chaque feu.
+- Nouvelles lignes d'arrêt blanches, adaptées au terrain et avec hauteur réglable.
+- Nouveau feu à potence pour les directions gauche, tout droit et droite.
+- Potence prolongée à 11,8 m.
+- Nouveau menu administrateur avec gestion des appareils, amendes, points, permis et vérification des conflits aux carrefours.
+- Les amendes pour les ouvriers, AutoDrive et Courseplay peuvent être activées ou désactivées séparément.
+
+### Système de feux de circulation
+- Commande centralisée de tous les feux d'un carrefour dans un rayon de 400 m.
+- Temps de vert individuels, phases orange, temps de dégagement et phases rouge-orange.
+- Mode nuit optionnel avec feu orange clignotant.
+- Feux piétons avec phase supplémentaire sur demande.
+- Le trafic IA s'arrête à la ligne d'arrêt lorsque le feu est rouge.
+- Barrière invisible optionnelle pour les véhicules lorsque le feu est rouge.
+- Feux doubles pour les voies gauche/tout droit et tout droit/droite.
+- Attribution automatique des groupes de signaux.
+- Les carrefours sont indiqués sur la carte.
+- Amélioration des feux à potence et des feux directionnels pour les routes à plusieurs voies.
+
+### Contrôle de vitesse
+- Limite de vitesse, tolérance et sens de mesure réglables.
+- Quatre niveaux d'amende selon le dépassement de vitesse.
+- Flash lumineux et notification à la ferme concernée.
+- Radar mobile avec fonction de déplacement.
+
+### Système de points et de permis
+- Un point pour chaque infraction au feu rouge ou excès de vitesse.
+- Avertissements à 6 et 7 points.
+- Retrait du permis à 8 points pendant 10 minutes réelles.
+- Compte à rebours de 15 secondes pour s'arrêter en sécurité.
+- Aucun point pour les infractions commises par les ouvriers, AutoDrive ou Courseplay.
+- Restitution automatique du permis de conduire.
+
+### Multijoueur et performances
+- Gestion des feux et des mesures de vitesse exclusivement côté serveur.
+- États des feux identiques pour tous les joueurs.
+- Transmission réseau uniquement lors des changements de phase.
+- Traitement optimisé par intervalles de 0,1 seconde.
+- Utilisation également possible sur les terrains non achetés.
+
+### Commandes
+- Réglage et démolition des appareils avec Alt gauche + J.
+- Regarder un appareil pour ouvrir directement ses paramètres.
+- Seuls les administrateurs peuvent acheter et configurer les feux et les radars.
+
+
+
+
+
+
+
+
+
+
